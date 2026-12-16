@@ -1,5 +1,7 @@
 cff-version: 1.2.0
-message: If you use LCV, please cite the paper below.
+message: >-
+  If you use LCV, please cite the software with its version. If you use the learner-context method or the
+  expert annotations, please also cite the paper under references.
 type: software
 title: "Learning Context Vault (LCV)"
 version: 0.2.0
@@ -12,32 +14,32 @@ repository-code: "https://github.com/johaun-hatchett/learning-context-vault"
 abstract: >-
   Toolkit for building synthetic learner contexts and measuring how LLM
   instructional strategy selection changes under learner-context personalization.
-preferred-citation:
-  type: conference-paper
-  title: "Learning Context Matters: Measuring and Diagnosing Personalization Gaps in LLM-Based Instructional Design"
-  authors:
-    - family-names: Hatchett
-      given-names: Johaun
-    - family-names: Basu Mallick
-      given-names: Debshila
-    - family-names: Bradford
-      given-names: Brittany C.
-    - family-names: Baraniuk
-      given-names: Richard G.
-  year: 2026
-  month: 6
-  start: 277
-  end: 292
-  volume: "16582"
-  conference:
-    name: "Artificial Intelligence in Education (AIED 2026)"
-    city: Seoul
-    country: KR
-    date-start: 2026-06-27
-    date-end: 2026-07-03
-  collection-title: "Artificial Intelligence in Education"
-  publisher:
-    name: Springer
-  doi: 10.1007/978-3-032-29755-6_19
-  url: "https://link.springer.com/chapter/10.1007/978-3-032-29755-6_19"
-  notes: Introduces the Personalization Policy Probe (P3 / PPP).
+references:
+  - type: conference-paper
+    title: "Learning Context Matters: Measuring and Diagnosing Personalization Gaps in LLM-Based Instructional Design"
+    authors:
+      - family-names: Hatchett
+        given-names: Johaun
+      - family-names: Basu Mallick
+        given-names: Debshila
+      - family-names: Bradford
+        given-names: Brittany C.
+      - family-names: Baraniuk
+        given-names: Richard G.
+    year: 2026
+    month: 6
+    start: 277
+    end: 292
+    volume: "16582"
+    conference:
+      name: "Artificial Intelligence in Education (AIED 2026)"
+      city: Seoul
+      country: KR
+      date-start: 2026-06-27
+      date-end: 2026-07-03
+    collection-title: "Artificial Intelligence in Education"
+    publisher:
+      name: Springer
+    doi: 10.1007/978-3-032-29755-6_19
+    url: "https://link.springer.com/chapter/10.1007/978-3-032-29755-6_19"
+    notes: Introduces the Personalization Policy Probe (P3 / PPP).
