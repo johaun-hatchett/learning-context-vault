@@ -26,7 +26,7 @@ from lcv.profiles.mslq import MSLQ
 
 
 def test_version():
-    assert lcv.__version__ == "0.2.0"
+    assert lcv.__version__ == "0.3.0.dev0"
 
 
 def test_assets_load():

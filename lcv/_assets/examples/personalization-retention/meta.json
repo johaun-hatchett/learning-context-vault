@@ -1,0 +1,7 @@
+{
+  "name": "personalization-retention",
+  "model": "gemini-3.5-flash-lite",
+  "reasoning_effort": "low",
+  "n_contexts": 10,
+  "description": "Singlet and dyad policies for bargaining / personalization-retention analysis."
+}
