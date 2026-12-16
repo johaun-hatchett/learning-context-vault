@@ -117,9 +117,19 @@ Named packs (each returns an `Example` mapping): `learner-context`, `differentia
 
 ## Cite
 
-If you use LCV, please cite
-[Learning Context Matters](https://link.springer.com/chapter/10.1007/978-3-032-29755-6_19) (AIED 2026);
-see [`CITATION.cff`](CITATION.cff).
+If you use LCV, please cite the software, with the version you used:
+
+> Hatchett, J. (2026). *Learning Context Vault (LCV)* (Version 0.2.0) [Computer software].
+> https://github.com/johaun-hatchett/learning-context-vault
+
+If you use the learner-context method or the expert annotations, please also cite the paper that
+introduced them:
+
+> Hatchett, J., Basu Mallick, D., Bradford, B. C., & Baraniuk, R. G. (2026).
+> [Learning Context Matters: Measuring and Diagnosing Personalization Gaps in LLM-Based Instructional Design](https://doi.org/10.1007/978-3-032-29755-6_19).
+> In *Artificial Intelligence in Education (AIED 2026)*, pp. 277–292. Springer.
+
+See [`CITATION.cff`](CITATION.cff) for both.
 
 ## Third-party material
 
