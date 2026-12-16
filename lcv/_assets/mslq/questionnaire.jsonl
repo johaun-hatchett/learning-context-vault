@@ -1,0 +1,81 @@
+{"number": 1, "text": "In a class like this, I prefer course material that really challenges me so I can learn new things.", "construct": "intrinsic_goal_orientation", "reverse_scored": false, "factor_loading": 0.64}
+{"number": 2, "text": "If I study in appropriate ways, then I will be able to learn the material in this course.", "construct": "control_beliefs", "reverse_scored": false, "factor_loading": 0.57}
+{"number": 3, "text": "When I take a test I think about how poorly I am doing compared with other students.", "construct": "test_anxiety", "reverse_scored": false, "factor_loading": 0.6}
+{"number": 4, "text": "I think I will be able to use what I learn in this course in other courses.", "construct": "task_value", "reverse_scored": false, "factor_loading": 0.57}
+{"number": 5, "text": "I believe I will receive an excellent grade in this class.", "construct": "self_efficacy", "reverse_scored": false, "factor_loading": 0.83}
+{"number": 6, "text": "I'm certain I can understand the most difficult material presented in the readings for this course.", "construct": "self_efficacy", "reverse_scored": false, "factor_loading": 0.7}
+{"number": 7, "text": "Getting a good grade in this class is the most satisfying thing for me right now.", "construct": "extrinsic_goal_orientation", "reverse_scored": false, "factor_loading": 0.71}
+{"number": 8, "text": "When I take a test I think about items on other parts of the test I can't answer.", "construct": "test_anxiety", "reverse_scored": false, "factor_loading": 0.42}
+{"number": 9, "text": "It is my own fault if I don't learn the material in this course.", "construct": "control_beliefs", "reverse_scored": false, "factor_loading": 0.38}
+{"number": 10, "text": "It is important for me to learn the course material in this class.", "construct": "task_value", "reverse_scored": false, "factor_loading": 0.64}
+{"number": 11, "text": "The most important thing for me right now is improving my overall grade point average, so my main concern in this class is getting a good grade.", "construct": "extrinsic_goal_orientation", "reverse_scored": false, "factor_loading": 0.58}
+{"number": 12, "text": "I'm confident I can learn the basic concepts taught in this course.", "construct": "self_efficacy", "reverse_scored": false, "factor_loading": 0.63}
+{"number": 13, "text": "If I can, I want to get better grades in this class than most of the other students.", "construct": "extrinsic_goal_orientation", "reverse_scored": false, "factor_loading": 0.48}
+{"number": 14, "text": "When I take tests I think of the consequences of failing.", "construct": "test_anxiety", "reverse_scored": false, "factor_loading": 0.62}
+{"number": 15, "text": "I'm confident I can understand the most complex material presented by the instructor in this course.", "construct": "self_efficacy", "reverse_scored": false, "factor_loading": 0.71}
+{"number": 16, "text": "In a class like this, I prefer course material that arouses my curiosity, even if it is difficult to learn.", "construct": "intrinsic_goal_orientation", "reverse_scored": false, "factor_loading": 0.69}
+{"number": 17, "text": "I am very interested in the content area of this course.", "construct": "task_value", "reverse_scored": false, "factor_loading": 0.88}
+{"number": 18, "text": "If I try hard enough, then I will understand the course material.", "construct": "control_beliefs", "reverse_scored": false, "factor_loading": 0.84}
+{"number": 19, "text": "I have an uneasy, upset feeling when I take an exam.", "construct": "test_anxiety", "reverse_scored": false, "factor_loading": 0.88}
+{"number": 20, "text": "I'm confident I can do an excellent job on the assignments and tests in this course.", "construct": "self_efficacy", "reverse_scored": false, "factor_loading": 0.86}
+{"number": 21, "text": "I expect to do well in this class.", "construct": "self_efficacy", "reverse_scored": false, "factor_loading": 0.89}
+{"number": 22, "text": "The most satisfying thing for me in this course is trying to understand the content as thoroughly as possible.", "construct": "intrinsic_goal_orientation", "reverse_scored": false, "factor_loading": 0.66}
+{"number": 23, "text": "I think the course material in this class is useful for me to learn.", "construct": "task_value", "reverse_scored": false, "factor_loading": 0.86}
+{"number": 24, "text": "When I have the opportunity in this class, I choose course assignments that I can learn from even if they don't guarantee a good grade.", "construct": "intrinsic_goal_orientation", "reverse_scored": false, "factor_loading": 0.55}
+{"number": 25, "text": "If I don't understand the course material, it is because I didn't try hard enough.", "construct": "control_beliefs", "reverse_scored": false, "factor_loading": 0.47}
+{"number": 26, "text": "I like the subject matter of this course.", "construct": "task_value", "reverse_scored": false, "factor_loading": 0.88}
+{"number": 27, "text": "Understanding the subject matter of this course is very important to me.", "construct": "task_value", "reverse_scored": false, "factor_loading": 0.84}
+{"number": 28, "text": "I feel my heart beating fast when I take an exam.", "construct": "test_anxiety", "reverse_scored": false, "factor_loading": 0.76}
+{"number": 29, "text": "I'm certain I can master the skills being taught in this class.", "construct": "self_efficacy", "reverse_scored": false, "factor_loading": 0.77}
+{"number": 30, "text": "I want to do well in this class because it is important to show my ability to my family, friends, employer, or others.", "construct": "extrinsic_goal_orientation", "reverse_scored": false, "factor_loading": 0.44}
+{"number": 31, "text": "Considering the difficulty of this course, the teacher, and my skills, I think I will do well in this class.", "construct": "self_efficacy", "reverse_scored": false, "factor_loading": 0.87}
+{"number": 32, "text": "When I study the readings for this course, I outline the material to help me organize my thoughts.", "construct": "organization", "reverse_scored": false, "factor_loading": 0.57}
+{"number": 33, "text": "During class time I often miss important points because I'm thinking of other things.", "construct": "self_regulation", "reverse_scored": true, "factor_loading": 0.4}
+{"number": 34, "text": "When studying for this course, I often try to explain the material to a classmate or friend.", "construct": "peer_learning", "reverse_scored": false, "factor_loading": 0.54}
+{"number": 35, "text": "I usually study in a place where I can concentrate on my course work.", "construct": "time_study_environment", "reverse_scored": false, "factor_loading": 0.52}
+{"number": 36, "text": "When reading for this course, I make up questions to help focus my reading.", "construct": "self_regulation", "reverse_scored": false, "factor_loading": 0.44}
+{"number": 37, "text": "I often feel so lazy or bored when I study for this class that I quit before I finish what I planned to do.", "construct": "effort_regulation", "reverse_scored": true, "factor_loading": 0.53}
+{"number": 38, "text": "I often find myself questioning things I hear or read in this course to decide if I find them convincing.", "construct": "critical_thinking", "reverse_scored": false, "factor_loading": 0.49}
+{"number": 39, "text": "When I study for this class, I practice saying the material to myself over and over.", "construct": "rehearsal", "reverse_scored": false, "factor_loading": 0.62}
+{"number": 40, "text": "Even if I have trouble learning the material in this class, I try to do the work on my own, without help from anyone.", "construct": "help_seeking", "reverse_scored": true, "factor_loading": 0.2}
+{"number": 41, "text": "When I become confused about something I'm reading for this class, I go back and try to figure it out.", "construct": "self_regulation", "reverse_scored": false, "factor_loading": 0.47}
+{"number": 42, "text": "When I study for this course, I go through the readings and my class notes and try to find the most important ideas.", "construct": "organization", "reverse_scored": false, "factor_loading": 0.55}
+{"number": 43, "text": "I make good use of my study time for this course.", "construct": "time_study_environment", "reverse_scored": false, "factor_loading": 0.81}
+{"number": 44, "text": "If course readings are difficult to understand, I change the way I read the material.", "construct": "self_regulation", "reverse_scored": false, "factor_loading": 0.54}
+{"number": 45, "text": "I try to work with other students from this class to complete the course assignments.", "construct": "peer_learning", "reverse_scored": false, "factor_loading": 0.82}
+{"number": 46, "text": "When studying for this course, I read my class notes and the course readings over and over again.", "construct": "rehearsal", "reverse_scored": false, "factor_loading": 0.63}
+{"number": 47, "text": "When a theory, interpretation, or conclusion is presented in class or in the readings, I try to decide if there is good supporting evidence.", "construct": "critical_thinking", "reverse_scored": false, "factor_loading": 0.76}
+{"number": 48, "text": "I work hard to do well in this class even if I don't like what we are doing.", "construct": "effort_regulation", "reverse_scored": false, "factor_loading": 0.65}
+{"number": 49, "text": "I make simple charts, diagrams, or tables to help me organize course material.", "construct": "organization", "reverse_scored": false, "factor_loading": 0.45}
+{"number": 50, "text": "When studying for this course, I often set aside time to discuss course material with a group of students from the class.", "construct": "peer_learning", "reverse_scored": false, "factor_loading": 0.84}
+{"number": 51, "text": "I treat the course material a: a starting point and try to develop my own ideas about it.", "construct": "critical_thinking", "reverse_scored": false, "factor_loading": 0.66}
+{"number": 52, "text": "I find it hard to stick to a study schedule.", "construct": "time_study_environment", "reverse_scored": true, "factor_loading": 0.52}
+{"number": 53, "text": "When I study for this class, I pull together information from different sources, such as lectures, readings, and discussions.", "construct": "elaboration", "reverse_scored": false, "factor_loading": 0.6}
+{"number": 54, "text": "Before I study new course material thoroughly, I often skim it to see how it is organized.", "construct": "self_regulation", "reverse_scored": false, "factor_loading": 0.53}
+{"number": 55, "text": "I ask myself questions to make sure I understand the material I have been studying in this class.", "construct": "self_regulation", "reverse_scored": false, "factor_loading": 0.58}
+{"number": 56, "text": "I try to change the way I study in order to fit the course requirements and the instructor's teaching style.", "construct": "self_regulation", "reverse_scored": false, "factor_loading": 0.43}
+{"number": 57, "text": "I often find that I have been reading for this class but don't know what it was all about.", "construct": "self_regulation", "reverse_scored": true, "factor_loading": 0.35}
+{"number": 58, "text": "I ask the instructor to clarify concepts I don't understand well.", "construct": "help_seeking", "reverse_scored": false, "factor_loading": 0.17}
+{"number": 59, "text": "I memorize key words to remind me of important concepts in this class.", "construct": "rehearsal", "reverse_scored": false, "factor_loading": 0.56}
+{"number": 60, "text": "When course work is difficult, I either give up or only study the easy parts.", "construct": "effort_regulation", "reverse_scored": true, "factor_loading": 0.52}
+{"number": 61, "text": "I try to think through a topic and decide what I am supposed to learn from it rather than just reading it over when studying for this course.", "construct": "self_regulation", "reverse_scored": false, "factor_loading": 0.6}
+{"number": 62, "text": "I try to relate ideas in this subject to those in other courses whenever possible.", "construct": "elaboration", "reverse_scored": false, "factor_loading": 0.6}
+{"number": 63, "text": "When I study for this course, I go over my class notes and make an outline of important concepts.", "construct": "organization", "reverse_scored": false, "factor_loading": 0.75}
+{"number": 64, "text": "When reading for this class, I try to relate the material to what I already know.", "construct": "elaboration", "reverse_scored": false, "factor_loading": 0.74}
+{"number": 65, "text": "I have a regular place set aside for studying.", "construct": "time_study_environment", "reverse_scored": false, "factor_loading": 0.56}
+{"number": 66, "text": "I try to play around with ideas of my own related to what I am learning in this course.", "construct": "critical_thinking", "reverse_scored": false, "factor_loading": 0.74}
+{"number": 67, "text": "When I study for this course, I write brief summaries of the main ideas from the readings and my class notes.", "construct": "elaboration", "reverse_scored": false, "factor_loading": 0.42}
+{"number": 68, "text": "When I can't understand the material in this course, I ask another student in this class for help.", "construct": "help_seeking", "reverse_scored": false, "factor_loading": 0.9}
+{"number": 69, "text": "I try to understand the material in this class by making connections between the readings and the concepts from the lectures.", "construct": "elaboration", "reverse_scored": false, "factor_loading": 0.71}
+{"number": 70, "text": "I make sure that I keep up with the weekly readings and assignments for this course.", "construct": "time_study_environment", "reverse_scored": false, "factor_loading": 0.64}
+{"number": 71, "text": "Whenever I read or hear an assertion or conclusion in this class, I think about possible alternatives.", "construct": "critical_thinking", "reverse_scored": false, "factor_loading": 0.67}
+{"number": 72, "text": "I make lists of important items for this course and memorize the lists.", "construct": "rehearsal", "reverse_scored": false, "factor_loading": 0.58}
+{"number": 73, "text": "I attend this class regularly.", "construct": "time_study_environment", "reverse_scored": false, "factor_loading": 0.37}
+{"number": 74, "text": "Even when course materials are dull and uninteresting, I manage to keep working until I finish.", "construct": "effort_regulation", "reverse_scored": false, "factor_loading": 0.74}
+{"number": 75, "text": "I try to identify students in this class whom I can ask for help if necessary.", "construct": "help_seeking", "reverse_scored": false, "factor_loading": 0.79}
+{"number": 76, "text": "When studying for this course I try to determine which concepts I don't understand well.", "construct": "self_regulation", "reverse_scored": false, "factor_loading": 0.61}
+{"number": 77, "text": "I often find that I don't spend very much time on this course because of other activities.", "construct": "time_study_environment", "reverse_scored": false, "factor_loading": 0.48}
+{"number": 78, "text": "When I study for this class, I set goals for myself in order to direct my activities in each study period.", "construct": "self_regulation", "reverse_scored": false, "factor_loading": 0.55}
+{"number": 79, "text": "If I get confused taking notes in class, I make sure I sort it out afterwards.", "construct": "self_regulation", "reverse_scored": false, "factor_loading": 0.5}
+{"number": 80, "text": "I rarely find time to review my notes or readings before an exam.", "construct": "time_study_environment", "reverse_scored": true, "factor_loading": 0.4}
+{"number": 81, "text": "I try to apply ideas from course readings in other class activities such as lecture and discussion.", "construct": "elaboration", "reverse_scored": false, "factor_loading": 0.65}

@@ -1,0 +1,97 @@
+{
+  "characteristics": [
+    {
+      "construct": "intrinsic_goal_orientation",
+      "observation": "The learner shows a moderate preference for course material that arouses their curiosity, even when it may be difficult to learn."
+    },
+    {
+      "construct": "extrinsic_goal_orientation",
+      "observation": "The learner places a strong emphasis on achieving a good grade in this class and finds earning a high grade highly satisfying at this time."
+    },
+    {
+      "construct": "task_value",
+      "observation": "The learner moderately likes the subject matter of this course."
+    },
+    {
+      "construct": "control_beliefs",
+      "observation": "The learner strongly believes that with sufficient effort they will be able to understand the course material."
+    },
+    {
+      "construct": "self_efficacy",
+      "observation": "The learner has a moderate expectation of doing well in this class."
+    },
+    {
+      "construct": "test_anxiety",
+      "observation": "The learner frequently experiences an uneasy, upset feeling when taking an exam."
+    },
+    {
+      "construct": "rehearsal",
+      "observation": "The learner shows a relatively low tendency to repeatedly reread their class notes and course readings when studying for this course."
+    },
+    {
+      "construct": "elaboration",
+      "observation": "The learner sometimes tries to relate the material they read for this class to what they already know, showing a moderate tendency to connect new information with prior knowledge."
+    },
+    {
+      "construct": "organization",
+      "observation": "The learner shows a relatively low tendency to review their class notes and create outlines of important concepts when studying for this course."
+    },
+    {
+      "construct": "critical_thinking",
+      "observation": "The learner only sometimes tries to decide whether a theory, interpretation, or conclusion presented in class or in readings is supported by good evidence."
+    },
+    {
+      "construct": "self_regulation",
+      "observation": "The learner only occasionally tries to determine which concepts they do not understand well when studying for this course."
+    },
+    {
+      "construct": "time_study_environment",
+      "observation": "The learner makes somewhat limited use of their study time for this course."
+    },
+    {
+      "construct": "effort_regulation",
+      "observation": "The learner tends to have difficulty persisting with coursework when the materials feel dull or uninteresting, and may not consistently keep working until finishing under low-interest conditions."
+    },
+    {
+      "construct": "peer_learning",
+      "observation": "The learner frequently sets aside time to discuss course material with a group of classmates when studying for this course."
+    },
+    {
+      "construct": "help_seeking",
+      "observation": "The learner often seeks assistance from classmates when they have difficulty understanding course material, indicating a tendency to use peer support as a learning resource."
+    },
+    {
+      "construct": "preference_for_silence",
+      "observation": "The learner prefers to work in complete silence."
+    },
+    {
+      "construct": "favorite_season",
+      "observation": "The learner's favorite season is autumn."
+    },
+    {
+      "construct": "number_of_siblings",
+      "observation": "The learner has two siblings."
+    },
+    {
+      "construct": "preference_for_handwritten_notes",
+      "observation": "The learner prefers handwritten notes over typed ones."
+    },
+    {
+      "construct": "interest_in_rocks_and_minerals",
+      "observation": "The learner has a collection of interesting rocks and minerals."
+    },
+    {
+      "construct": "favorite_color",
+      "observation": "The learner's favorite color is blue."
+    },
+    {
+      "construct": "preference_for_physical_books",
+      "observation": "The learner prefers reading physical books over e-books."
+    },
+    {
+      "construct": "interest_in_crossword_puzzles",
+      "observation": "The learner enjoys solving crossword puzzles."
+    }
+  ],
+  "objective": "The learner wants to practice using the Fundamental Theorem of Calculus to evaluate definite integrals."
+}

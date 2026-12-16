@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lcv"
+version = "0.2.0"
+description = "Learning Context Vault (LCV): toolkit for building learner contexts and measuring LLM instructional personalization."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    # core experiment pipeline
+    "numpy",
+    "pandas",
+    "openai",
+    "anthropic",
+    "google-genai",
+    "python-dotenv",
+    # analysis / figures (package analysis helpers; study notebooks own their own style)
+    "matplotlib",
+    "scipy",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+studies = ["scienceplots", "krippendorff"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["lcv*"]
+
+[tool.setuptools.package-data]
+"lcv" = ["_assets/**/*"]

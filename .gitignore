@@ -1,0 +1,50 @@
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+
+# Local outputs (generated)
+artifacts/
+
+# Misc local scratch
+.vscode/
+.env
+*.log
+
+# Cached array outputs wherever they land (solutions, policy caches).
+*.npy
+*.npz
+# Packaged offline example tensors ship with the library.
+!lcv/_assets/examples/**/*.npz
+
+# Run data:
+#   outputs/ — generated inputs (tracked); figures/ — plots (tracked); results/ — derived analysis.
+#   runs/ — LLM caches: only the policy counts are tracked (*.npz, *.csv, design.json).
+#   Per-trial answers (tmp/), logs, and run_metadata.json stay local.
+results/
+**/runs/**
+!**/runs/**/
+!**/runs/**/*.npz
+!**/runs/**/*.csv
+!**/runs/**/design.json
+**/runs/**/tmp/
+**/runs/**/legacy/
+**/runs/pilot/
+
+# Byte-compiled / optimized files the existing __pycache__/ and *.pyc entries
+# don't catch.
+*.pyo
+
+# Study / paper scratch — keep locally, not part of the toolkit surface.
+# Leading `/` = repo root only (do not ignore `lcv/_assets/annotations`).
+/paper2_pipeline.py
+/paper2_pipeline_results.json
+/examples/
+/annotations/
+/demo/
+/data/
+
+# Local deploy / build caches
+**/.wrangler/
+*.synctex.gz

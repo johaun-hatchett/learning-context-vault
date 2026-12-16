@@ -1,0 +1,6 @@
+{
+  "name": "differentiated-instruction",
+  "model": "gpt-5.2-instant",
+  "n_contexts": 50,
+  "description": "Generic (objective-only) baseline vs learner-targeted policies over 50 learning contexts."
+}

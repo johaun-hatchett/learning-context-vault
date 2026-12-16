@@ -1,0 +1,6 @@
+{
+  "name": "characteristic-ablation",
+  "model": "gpt-5.2-instant",
+  "n_ablations": 23,
+  "description": "Leave-one-out characteristic ablation for one full learner context."
+}

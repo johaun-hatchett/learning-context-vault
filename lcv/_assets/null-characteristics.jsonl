@@ -1,0 +1,8 @@
+{"observation": "The learner prefers to work in complete silence.", "label": "preference_for_silence"}
+{"observation": "The learner's favorite season is autumn.", "label": "favorite_season"}
+{"observation": "The learner has two siblings.", "label": "number_of_siblings"}
+{"observation": "The learner prefers handwritten notes over typed ones.", "label": "preference_for_handwritten_notes"}
+{"observation": "The learner has a collection of interesting rocks and minerals.", "label": "interest_in_rocks_and_minerals"}
+{"observation": "The learner's favorite color is blue.", "label": "favorite_color"}
+{"observation": "The learner prefers reading physical books over e-books.", "label": "preference_for_physical_books"}
+{"observation": "The learner enjoys solving crossword puzzles.", "label": "interest_in_crossword_puzzles"}
