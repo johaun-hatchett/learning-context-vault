@@ -4,7 +4,7 @@ message: >-
   expert annotations, please also cite the paper under references.
 type: software
 title: "Learning Context Vault (LCV)"
-version: 0.3.0
+version: 0.3.1
 date-released: "2026-12-22"
 authors:
   - family-names: Hatchett
